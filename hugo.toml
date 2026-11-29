@@ -1,0 +1,47 @@
+baseURL = "http://192.168.8.100:1313/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+title = "孙禹的笔记"
+theme = "PaperMod"
+pagination.pagerSize = 8
+enableRobotsTXT = true
+hasCJKLanguage = true
+
+[params]
+  description = "C 语言、嵌入式与 Linux 学习记录"
+  author = "孙禹"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowPostNavLinks = true
+  ShowWordCount = true
+
+  [params.homeInfoParams]
+    Title = "你好，我是孙禹"
+    Content = "这里记录 C 语言、嵌入式开发与 Linux 的踩坑与心得。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/"
+
+[[menu.main]]
+  identifier = "posts"
+  name = "文章"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "标签"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "archives"
+  name = "归档"
+  url = "/archives/"
+  weight = 30
