@@ -24,8 +24,8 @@ hasCJKLanguage = true
   ShowPostNavLinks = true
   ShowWordCount = true
   ShowRSSButtonInSectionTermList = true
-  # RSS 输出全文（关掉即只输出摘要）
-  ShowFullTextinRSS = false
+  # RSS 输出全文（含）还是摘要（不含）
+  ShowFullTextinRSS = true
 
   [params.homeInfoParams]
     Title = "你好，我是孙禹"
