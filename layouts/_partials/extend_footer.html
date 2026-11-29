@@ -1,4 +1,4 @@
-{{- /* 站内搜索键盘快捷键：/ 聚焦搜索框，Esc 失焦 */ -}}
+{{- /* 站内搜索快捷键：按 / 聚焦搜索框（主题自带 load 时聚焦 + Esc 清空结果，此处不再重复处理 Esc） */ -}}
 <script>
   (function () {
     var input = document.getElementById('searchInput');
@@ -9,9 +9,6 @@
         e.preventDefault();
         input.focus();
         input.select();
-      }
-      if (e.key === 'Escape' && document.activeElement === input) {
-        input.blur();
       }
     });
   })();
