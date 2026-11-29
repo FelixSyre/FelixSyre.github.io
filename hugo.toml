@@ -7,6 +7,10 @@ pagination.pagerSize = 8
 enableRobotsTXT = true
 hasCJKLanguage = true
 
+# 首页额外输出 JSON（站内搜索索引）与 RSS（订阅源）
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [params]
   description = "C 语言、嵌入式与 Linux 学习记录"
   author = "孙禹"
@@ -19,6 +23,9 @@ hasCJKLanguage = true
   TocOpen = false
   ShowPostNavLinks = true
   ShowWordCount = true
+  ShowRSSButtonInSectionTermList = true
+  # RSS 输出全文（关掉即只输出摘要）
+  ShowFullTextinRSS = false
 
   [params.homeInfoParams]
     Title = "你好，我是孙禹"
@@ -39,6 +46,12 @@ hasCJKLanguage = true
   name = "标签"
   url = "/tags/"
   weight = 20
+
+[[menu.main]]
+  identifier = "search"
+  name = "搜索"
+  url = "/search/"
+  weight = 25
 
 [[menu.main]]
   identifier = "archives"
