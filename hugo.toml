@@ -45,3 +45,6 @@ hasCJKLanguage = true
   name = "归档"
   url = "/archives/"
   weight = 30
+
+[markup.goldmark.renderer]
+  unsafe = true
